@@ -36,7 +36,7 @@
    */
    ```
 
-1. Write a JavaScript function that overrides the default `console.log` behavior so that every message logged to the console is automatically prefixed with the current date and time. Then, demonstrate the new behavior by logging at least one message.  
+1. Write a JavaScript function that overrides the default `console.log` behavior so that every message logged to the console is automatically prefixed with the current date and time.  
 
     **Note :** You can use `Date()` to get a string with the current date and time in the default format.  
 
