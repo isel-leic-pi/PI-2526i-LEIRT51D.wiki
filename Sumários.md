@@ -1,4 +1,4 @@
-# Apresentação 
+# Apresentação (8-9-2025)
 
 - Apresentação da disciplina Introdução à Programação na Web - IPW
 - Modo de funcionamento da UC
@@ -15,13 +15,13 @@
 
 ---
 
-# Git, GitHub 
+# Git, GitHub (11-9-2025)
 
 - Comandos - init, status, add, commit, push, pull 
 
 ---
 
-# Enquadramento da UC de IPW. Linguagem JavaScript 
+# Enquadramento da UC de IPW. Linguagem JavaScript (11-9-2025)
 
 - World Wide Web (WWW)
   - História
@@ -73,8 +73,8 @@
 
 [Eloquent Javascript - Capitulo 4](https://eloquentjavascript.net/04_data.html)
 
-<!---
 
+# Linguagem JavaScript: Funções (15-9-2025)
 ---
 
 - As funções são declaradas como literais que criam um valor função. 2 formas (existe uma 3ª forma):
@@ -96,7 +96,7 @@
 
 ---
 
-# Linguagem JavaScript: Funções Continuação
+# Linguagem JavaScript: Funções Continuação (17-9-2025)
 
 - Higher-Order Functions
 
@@ -129,6 +129,8 @@ prototype chain
 - [Eloquent Javascript - Capitulo 3](https://eloquentjavascript.net/03_functions.html)
 - [Eloquent Javascript - Capitulo 5](https://eloquentjavascript.net/05_higher_order.html)
 - [strict mode](http://devdocs.io/javascript/strict_mode)
+
+<!---
 
 # Node.js: Introdução 
 
