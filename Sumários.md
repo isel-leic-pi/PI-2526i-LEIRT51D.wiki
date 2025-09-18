@@ -130,9 +130,9 @@ prototype chain
 - [Eloquent Javascript - Capitulo 5](https://eloquentjavascript.net/05_higher_order.html)
 - [strict mode](http://devdocs.io/javascript/strict_mode)
 
-<!---
 
-# Node.js: Introdução 
+
+# Node.js: Introdução (22-9-2025)
 
 - Node.js:  Google's **V8 JavaScript engine** + **event loop** + **low-level I/O API**;
 
@@ -148,12 +148,15 @@ prototype chain
 - ECMAScript Modules
    - "type": "module" no ficheiro package.json
 
+---
 - Testes unitários com a framework Mocha
+   - `npm install mocha chai --save-dev` - instala `mocha` e `chai` como dependência de desenvolvimento.
   - Executar testes
      - "scripts": { "test": "mocha"} no ficheiro package.json
      - npm run test
-
 ---
+
+# Node.js: Modelo assíncrono (22-9-2025)
 
 - **Event Loop** para executar **operações** (na forma de **callbacks**) quando um **evento** ocorre.
 - _Felix Geisendörfer_: “everything runs in parallel except your code.”
@@ -192,7 +195,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
  - [Chai](https://www.chaijs.com)
  - [Eloquent Javascript - Capitulo 11](https://eloquentjavascript.net/11_async.html)
 
-# URIs e Protocolo HTTP
+# URIs e Protocolo HTTP (24-9-2025)
 
 - URI (Uniform Resource Identifier) - Identificador único de um recurso
   - URN (Uniform Resource Name) - Identifica o recurso por nome
@@ -233,12 +236,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - Pedidos HTTP GET usando Promises 
 
 
-# Aula prática  
-
-# Aula prática 
-
-
-# World Wide Web, URIs, Protocolo HTTP (Continuação) - 16/10/2024
+# World Wide Web, URIs, Protocolo HTTP (Continuação) (29-9-2025)
 
 - _World Wide Web_
   - Perspetiva Histórica
@@ -335,7 +333,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
 - [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
 
-# ElasticSearch Web API 
+# ElasticSearch Web API (29-9-2025)
 
 - ElasticSearch - _schema-free_ + RESTful + NoSQL
 - ElasticSearch - Armazena e indexa documentos JSON via HTTP
@@ -358,16 +356,14 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 > curl -X PUT --data '{ "name" : "Filipe" }' -H "Content-Type: application/json" http://localhost:9200/books/_doc/b01
 > curl -X POST --data '{ "name" : "Joao" }' -H "Content-Type: application/json" http://localhost:9200/books/_doc
 ```
-
 ---
 
 **Recursos**
 
 - [Getting started with Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html)
 
-# Aula prática
 
-# Módulo Express
+# Módulo Express (1-10-2025)
 
 - Utilização do módulo 'express' para implementação de um servidor HTTP
 
@@ -397,6 +393,8 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - [Express](https://expressjs.com)
 
+# Aula Prática - Trabalho (6-10-2025)
+<!---
 # Desenho e implementação duma Web API 
 
 - Desenho e documentação duma Web API para gestão de tarefas
