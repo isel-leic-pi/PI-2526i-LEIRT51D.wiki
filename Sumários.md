@@ -143,7 +143,6 @@ prototype chain
     - [Registry](https://docs.npmjs.com/misc/registry)
   - npm CLI
     - `npm init` -y - Cria um ficheiro package.json
-    - `npm install mocha chai --save-dev` - instala `mocha` e `chai` como dependência de desenvolvimento.
 
 - ECMAScript Modules
    - "type": "module" no ficheiro package.json
