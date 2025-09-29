@@ -194,7 +194,22 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
  - [Chai](https://www.chaijs.com)
  - [Eloquent Javascript - Capitulo 11](https://eloquentjavascript.net/11_async.html)
 
-# URIs e Protocolo HTTP (24-9-2025)
+
+# Node.js: Modelo assíncrono (24-9-2025)
+
+- Revisão da aula anterior
+- Pedidos HTTP GET usando Promises 
+
+# Node.js: Modelo assíncrono (29-9-2025)
+
+- Revisão da aula anterior
+- Promise.resolve() e Promise.reject()
+- Fetch override
+- Modelos assíncronos:
+  - `async` / `await` - semelhante ao idioma síncrono.
+  
+
+# URIs e Protocolo HTTP (29-9-2025)
 
 - URI (Uniform Resource Identifier) - Identificador único de um recurso
   - URN (Uniform Resource Name) - Identifica o recurso por nome
@@ -232,10 +247,12 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - 500 - Erro no servidor
     - 500, 502 e 504
 
-- Pedidos HTTP GET usando Promises 
 
+# Revisões (1-10-2025)
 
-# World Wide Web, URIs, Protocolo HTTP (Continuação) (29-9-2025)
+# Aula Prática - Trabalho (6-10-2025)
+
+# World Wide Web, URIs, Protocolo HTTP (Continuação) (8-10-2025)
 
 - _World Wide Web_
   - Perspetiva Histórica
@@ -332,7 +349,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
 - [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
 
-# ElasticSearch Web API (29-9-2025)
+# ElasticSearch Web API (8-10-2025)
 
 - ElasticSearch - _schema-free_ + RESTful + NoSQL
 - ElasticSearch - Armazena e indexa documentos JSON via HTTP
@@ -362,7 +379,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [Getting started with Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html)
 
 
-# Módulo Express (1-10-2025)
+# Módulo Express (13-10-2025)
 
 - Utilização do módulo 'express' para implementação de um servidor HTTP
 
@@ -392,7 +409,6 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - [Express](https://expressjs.com)
 
-# Aula Prática - Trabalho (6-10-2025)
 <!---
 # Desenho e implementação duma Web API 
 
