@@ -309,7 +309,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
     <body><h1>Object Moved</h1>This document may be found <a HREF="https://www.isel.pt/">here</a></body>
 ```
 
-- Demonstração de pedidos e resposta HTTP via _curl_, _browser_ e Postman;
+- Demonstração de pedidos e resposta HTTP _browser_ e Rest Client;
 
 - Métodos HTTP 
   - GET 
