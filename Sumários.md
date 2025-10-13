@@ -349,7 +349,45 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [URI Schemes @ IANA](https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml)
 - [HTTP Status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
 
-# ElasticSearch Web API (8-10-2025)
+
+# Módulo Express e Promises (08-10-2025)
+
+- Promises - Promise.all 
+
+- Utilização do módulo 'express' para implementação de um servidor HTTP
+
+- Módulo Express:
+  - Módulo que disponibiliza uma *framework web* robusta e extensível
+  - _Routing_
+    - Determina como a aplicação responde a um pedido para um _endpoint_
+    - Registo de rotas/_endpoints_
+      - Método HTTP
+      - _path_
+      - _handler_ - função que é invocada quando há um pedido para a rota registada
+ 
+  - Passagem de parâmetros/dados por:
+    - _route parameters_
+    - query-string
+    - corpo do pedido
+
+  - Acesso ao corpo do pedido HTTP `req.body`
+    - É necessário um _middleware_ para cada `content-type`
+    - _Built-in middlewares_
+      - `express.static` - serve conteúdos estático
+      - `express.json` - _parsing_ de _payloads_ JSON
+      - `express.urlencoded` - _parsing_ de _URL-encoded payloads_
+    - Para outros *content types* são necessários *middlewares* externos
+
+**Recursos**
+
+- [Express](https://expressjs.com)
+
+# Módulo Express(continuação) e Promises(13-10-2025)
+
+- Função construtora Promise
+- Exercícios
+
+# ElasticSearch e Revisões sobre Promises (15-10-2025) 
 
 - ElasticSearch - _schema-free_ + RESTful + NoSQL
 - ElasticSearch - Armazena e indexa documentos JSON via HTTP
@@ -379,35 +417,6 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [Getting started with Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html)
 
 
-# Módulo Express (13-10-2025)
-
-- Utilização do módulo 'express' para implementação de um servidor HTTP
-
-- Módulo Express:
-  - Módulo que disponibiliza uma *framework web* robusta e extensível
-  - _Routing_
-    - Determina como a aplicação responde a um pedido para um _endpoint_
-    - Registo de rotas/_endpoints_
-      - Método HTTP
-      - _path_
-      - _handler_ - função que é invocada quando há um pedido para a rota registada
- 
-  - Passagem de parâmetros/dados por:
-    - _route parameters_
-    - query-string
-    - corpo do pedido
-
-  - Acesso ao corpo do pedido HTTP `req.body`
-    - É necessário um _middleware_ para cada `content-type`
-    - _Built-in middlewares_
-      - `express.static` - serve conteúdos estático
-      - `express.json` - _parsing_ de _payloads_ JSON
-      - `express.urlencoded` - _parsing_ de _URL-encoded payloads_
-    - Para outros *content types* são necessários *middlewares* externos
-
-**Recursos**
-
-- [Express](https://expressjs.com)
 
 <!---
 # Desenho e implementação duma Web API 
