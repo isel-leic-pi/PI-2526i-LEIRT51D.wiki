@@ -107,7 +107,7 @@ Using the **Express** library in Node.js, create a **Web API** to manage a colle
 
 The API must support the following operations:
 
-| HTTP Method | Endpoint               | Description                                                                 |
+| HTTP Method | Path Template              | Description                                                                 |
 |--------------|------------------------|-----------------------------------------------------------------------------|
 | GET          | `/students`            | Returns all students. Supports a query string parameter `limit` to restrict the number of students returned. |
 | GET          | `/students/:id`        | Returns the student with the specified `id`.                               |
