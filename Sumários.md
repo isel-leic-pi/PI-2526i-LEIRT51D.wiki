@@ -418,8 +418,20 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 
 
-<!---
-# Desenho e implementação duma Web API 
+# Express Middlewares (20-10-2025)
+
+- Exercicio 5 
+- _Middlewares_
+    - São funções que têm acesso ao objeto `Request` (`req`) e `Response` (`res`) e a função `next`, no cíclo de atendimento de um pedido HTTP.
+    - função com o descritor `(req, resp, next) => void`
+    - Podem realizar as seguintes tarefas:
+      - Executar código
+      - Alterar os objetos `Request` e `Response`
+      - Terminar o pedido (enviando a resposta)
+      - Invocar o _middleware_ seguinte
+
+
+# Desenho e implementação duma Web API (22-10-2025)
 
 - Desenho e documentação duma Web API para gestão de tarefas
 - Swagger
@@ -427,11 +439,11 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - server.js
   - tasks-web-api.js
   - tasks-services.js
-  - tasks-db-mem.js
-- Implementação em memória - tasks-db-mem.js
+  - tasks-data-mem.js
+- Implementação em memória - tasks-data-mem.js
 
 
-# Aula prática
+<!--- # Aula prática
 
 
 # Continuação da implementação da Web API
