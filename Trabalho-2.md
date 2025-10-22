@@ -1,5 +1,3 @@
-##DRAFT
-
 <div style="text-align: center">
 Instituto Superior de Engenharia de Lisboa
 <div style="font-size: 80%">
@@ -14,7 +12,7 @@ Winter Semester of 2025/2026 – <strong>2nd practical assignment - FOCCACIA - P
 
 ---
 
-
+## DRAFT
 
 
 # Delivery
