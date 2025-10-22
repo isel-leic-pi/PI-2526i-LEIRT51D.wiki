@@ -218,7 +218,7 @@ The dependencies between these modules are as follows:
 
 <pre>
 foccacia-server.mjs -> foccacia-web-api.mjs -> foccacia-services.mjs -> fapi-teams-data.mjs
--> foccacia-data-mem.mjs
+                                                                     -> foccacia-data-mem.mjs
 </pre>
 
 
