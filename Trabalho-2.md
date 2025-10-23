@@ -165,7 +165,7 @@ The application must be developed with Node.js technology. To handle/receive HTT
 
 
 
-The [API Football](https://www.api-football.com/) must be used to obtain data (query) about the teams.
+The [API Football](https://www.football-data.org) must be used to obtain data (query) about the teams.
 
 
 
