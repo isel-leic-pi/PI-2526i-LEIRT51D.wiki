@@ -13,16 +13,12 @@ Winter Semester of 2025/2026 – <strong>2nd practical assignment - FOCCACIA - P
 ---
 
 
-
-
 # Delivery
 
 
 
 
 ### **Due date for this assignment: 23/11/2025-23h59**
-
-
 
 
 ### **Delivery method**
@@ -57,21 +53,9 @@ The assignment should be delivered in this repository, by creating a tag called 
 The practical component evaluation for this course will be carried out based on the FOCCACIA (FOotball Complete Clubs Api and Chelas Internet Application), to be developed throughout the semester. This application provides access, through a web interface (hypermedia), using the information provided by the [API Football](https://www.football-data.org/).
 To access this API, each student must have the API key that identifies the student application's requests (obtain by email after sign in). That key must be included in the header X-Auth-Token of each HTTP request. Note that this is a free API, and therefore it has [rate limits](https://www.football-data.org/pricing) for your requests. Be sure you understand and comply with these limits.
 
-
-
-
-
-
-
-
 The development will be carried out incrementally, necessarily involving several code refactoring cycles and, therefore, it is essential that you make use of good programming practices in general, in order to reduce the effort associated with each cycle.
 
-
-
-
 The development of the FOCCACIA application has 3 development cycles, phased in three parts (Part 1, Part 2 and Part 3). For each one, the deadline for delivering the solution will be defined, and it will be a non-negotiable requirement.
-
-
 
 
 For each FOCCACIA functionality, the corresponding HTTP *endpoint- must be defined. The description of the application API (i.e. all application endpoints) must appear on the repository in an [OpenAPI](https://github.com/OAI/OpenAPI-Specification) file, named `docs/foccacia-api-spec.json` (or .yaml). The repository must also contain REST client compatible files (with .http extension), with the requests that validate the API, in a file named `docs/foccacia-api-test.http`.
@@ -88,13 +72,7 @@ Summary of the artifacts to be submitted upon delivery:
 - Http files compatible with [REST Client Visual Studio Code Plugin](https://marketplace.visualstudio.com/items?itemName=humao.rest-client) - `docs/foccacia-api-requests.http`
 - Node.js FOCCACIA application files
 
-
-
-
 # Functional Requirements
-
-
-
 
 Develop a web application that provides a web API that follows current principals of current Web the REST principles, with responses in JSON format and that supports the following features:
 
@@ -109,33 +87,38 @@ Develop a web application that provides a web API that follows current principal
 
 - Favorite "Best XI" Groups - Each group represents a user’s selection of their favorite players from a specific competition and year.
 
+ - Create group providing its name, description, competition and year
+ - Edit group by changing its name and description
+ - List all groups
+ - Delete a group
+ - Get group details, returns:
+   - Group `name`
+   - Group `description`
+   - `competition` and `year`
+   - List of selected players including:
+     	- `playerId`
+   	- `playerName`
+  	- `teamId`
+   	- `teamName`
+	- `position`
+	- `nationality`
+	- `age`
 
-  - Create group providing its name, description, competition and year
-  - Edit group by changing its name and description
-  - List all groups
-  - Delete a group
-  - Get group details, returns:
-    - Group `name`
-    - Group `description`
-    - `competition` and `year`
-    - List of selected players including:
-      - `playerId`
-      - `playerName`
-      - `teamId`
-      - `teamName`
 
-  - Add a player to a group’s Best XI, for each player added, store:
-    - `playerId`
-    - `playerName`
-    - `teamCode`
-    - `teamName`
+
+
+
+
+ - Add a player to a group’s Best XI, for each player added, store:
+   - `playerId`
+   - `playerName`
+   - `teamCode`
+   - `teamName`
 
 
 Each group may have 11 players at maximum, and each player must belong to the year and competition of the group.  
 
-
  - Remove a player from a group
-
 
 - Create new user, given its username
 For all group operations, a user token must be sent in the [Authorization header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) using a Bearer Token. This token is generated at user creation, and consists of a UUID string, obtained from the `crypto.randomUUID()` method.
