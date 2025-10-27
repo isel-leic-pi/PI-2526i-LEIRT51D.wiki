@@ -12,7 +12,7 @@ Winter Semester of 2025/2026 – <strong>2nd practical assignment - FOCCACIA - P
 
 ---
 
-## DRAFT
+
 
 
 # Delivery
@@ -20,7 +20,7 @@ Winter Semester of 2025/2026 – <strong>2nd practical assignment - FOCCACIA - P
 
 
 
-### **Due date for this assignment: **
+### **Due date for this assignment: 23/11/2025-23h59**
 
 
 
@@ -31,12 +31,6 @@ Winter Semester of 2025/2026 – <strong>2nd practical assignment - FOCCACIA - P
 
 
 The delivery method is done through Github Classroom, using the invitation links below. Following the corresponding link, login with your github user and select your student id to make the correspondence between them and create a new group or join an existing one. If you create a new repository, the repository name should be: `<LEIC|LEIRT>2526i-<COURSE><CLASS>-<GROUP_NUMBER>`. For example:
-
-
-
-
-
-
 
 
 - Group 2 for class LEIC31D from IPW course, should name the repository: `LEIC2526i-IPW31D-G02`
@@ -107,13 +101,13 @@ Develop a web application that provides a web API that follows current principal
 
 
 
-- Get competitions for a specific area (England identifier is 2072) (using URI `http://api.football-data.org/v4/competitions?area=<AreaId>`)
+- Get the available competitions. For each competition it must return the code and name.
 
 
-- Get teams for a specific competition and season (using URI `http://api.football-data.org/v4/competitions/<CompetitionId>/teams?season=<year>`)
+- Get teams for a specific competition and season. For each team, it must contain the team name, country and the name and position for all its players.
 
 
-- Favorite "Best XI" Groups - Each group represents a user’s selection of their favorite eleven players from a specific competition and year.
+- Favorite "Best XI" Groups - Each group represents a user’s selection of their favorite players from a specific competition and year.
 
 
  - Create group providing its name, description, competition and year
@@ -125,10 +119,13 @@ Develop a web application that provides a web API that follows current principal
    - Group `description`
    - `competition` and `year`
    - List of selected players including:
-     - `playerId`
-     - `playerName`
-     - `teamId`
-     - `teamName`
+     	- `playerId`
+   	- `playerName`
+  	- `teamId`
+   	- `teamName`
+	- `position`
+	- `nationality`
+	- `age`
 
 
 
@@ -138,15 +135,14 @@ Develop a web application that provides a web API that follows current principal
  - Add a player to a group’s Best XI, for each player added, store:
    - `playerId`
    - `playerName`
-   - `teamId`
+   - `teamCode`
    - `teamName`
 
 
+Each group may have 11 players at maximum, and each player must belong to the year and competition of the group.  
 
 
  - Remove a player from a group
-
-
 
 
 - Create new user, given its username
@@ -165,14 +161,21 @@ The application must be developed with Node.js technology. To handle/receive HTT
 
 
 
-The [API Football](https://www.football-data.org) must be used to obtain data (query) about the teams.
+The [API Football](https://www.football-data.org/) must be used to obtain data (query) about the teams. Here follow some resources that may be used in the implementation. These are just suggestions. Each group may use other resources available in the API. 
+
+
+- Get all competitions: `http://api.football-data.org/v4/competitions`)
+
+
+- Get the details of a competition for a specific season: `http://api.football-data.org/v4/competitions/<CompetitionCode>/teams?season=<year>`)
+
+
+- Get the details of a team for a specific season: `http://api.football-data.org/v4/competitions/teams/<teamId>?season=<year>`)
 
 
 
 
 The data that is specific to the application, which can be created, altered and deleted, namely the entire group management, in this phase must be stored in memory.
-
-
 
 
 Any of the base modules of Node.js can be used. In addition to these, in this 1st part of the work, only the following modules can be used:
@@ -181,7 +184,7 @@ Any of the base modules of Node.js can be used. In addition to these, in this 1s
 
 
 - express - Handling HTTP requests
-- debug – Debug messages
+- debug – Debug messages (optional)
 - mocha and optionally chai - Unit tests
 
 
@@ -218,7 +221,7 @@ The dependencies between these modules are as follows:
 
 <pre>
 foccacia-server.mjs -> foccacia-web-api.mjs -> foccacia-services.mjs -> fapi-teams-data.mjs
-                                                                     -> foccacia-data-mem.mjs
+-> foccacia-data-mem.mjs
 </pre>
 
 
@@ -255,6 +258,7 @@ The server application development methodology must be as follows and in this or
 
 - <code>`fapi-teams-data.mjs`</code> - access to the API Football.
 - <code>`foccacia-data-mem.mjs`</code> - access groups data.
+
 
 
 
