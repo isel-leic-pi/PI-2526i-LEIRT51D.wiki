@@ -110,25 +110,25 @@ Develop a web application that provides a web API that follows current principal
 - Favorite "Best XI" Groups - Each group represents a user’s selection of their favorite players from a specific competition and year.
 
 
- - Create group providing its name, description, competition and year
- - Edit group by changing its name and description
- - List all groups
- - Delete a group
- - Get group details, returns:
-   - Group `name`
-   - Group `description`
-   - `competition` and `year`
-   - List of selected players including:
-     - `playerId`
-     - `playerName`
-     - `teamId`
-     - `teamName`
+  - Create group providing its name, description, competition and year
+  - Edit group by changing its name and description
+  - List all groups
+  - Delete a group
+  - Get group details, returns:
+    - Group `name`
+    - Group `description`
+    - `competition` and `year`
+    - List of selected players including:
+      - `playerId`
+      - `playerName`
+      - `teamId`
+      - `teamName`
 
- - Add a player to a group’s Best XI, for each player added, store:
-   - `playerId`
-   - `playerName`
-   - `teamCode`
-   - `teamName`
+  - Add a player to a group’s Best XI, for each player added, store:
+    - `playerId`
+    - `playerName`
+    - `teamCode`
+    - `teamName`
 
 
 Each group may have 11 players at maximum, and each player must belong to the year and competition of the group.  
