@@ -119,18 +119,10 @@ Develop a web application that provides a web API that follows current principal
    - Group `description`
    - `competition` and `year`
    - List of selected players including:
-     	- `playerId`
-   	- `playerName`
-  	- `teamId`
-   	- `teamName`
-	- `position`
-	- `nationality`
-	- `age`
-
-
-
-
-
+     - `playerId`
+     - `playerName`
+     - `teamId`
+     - `teamName`
 
  - Add a player to a group’s Best XI, for each player added, store:
    - `playerId`
