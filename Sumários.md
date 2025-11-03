@@ -443,15 +443,18 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - Implementação em memória - tasks-data-mem.js
 
 
-<!--- # Aula prática
+# Aula prática (27-10-2025)
 
+# Continuação da implementação da Web API( 29-10-2025)
+  - Introdução de utilizadores
+  - Token Authentication
 
-# Continuação da implementação da Web API
+<!--- # Continuação da implementação da Web API (3-11-2025)
+  - Tratamento de erros
+  - Testes Unitários 
 
-- Tratamento de erros
-- Introdução de utilizadores
-- Token Authentication
-- Testes Unitários com Promises
+# Continuação da implementação da Web API (5-11-2025)
+  - Injeção de dependências
 
 # Linguagem HTML
 
