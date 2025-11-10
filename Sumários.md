@@ -416,8 +416,6 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - [Getting started with Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html)
 
-
-
 # Express Middlewares (20-10-2025)
 
 - Exercicio 5 
@@ -449,14 +447,12 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - Introdução de utilizadores
   - Token Authentication
 
-<!--- # Continuação da implementação da Web API (3-11-2025)
+# Continuação da implementação da Web API (3-11-2025)
   - Tratamento de erros
-  - Testes Unitários 
+   
+#  Aula prática para o trabalho (5-11-2025)
 
-# Continuação da implementação da Web API (5-11-2025)
-  - Injeção de dependências
-
-# Linguagem HTML
+# Linguagem HTML (10-11-2025)
 
 - _Hypertext Markup Language (HTML)_
   - Define a estrutura e significado (semântica) dos documentos
@@ -472,9 +468,9 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
   - Elementos sem qualquer significado semântico. Apenas servem como contentores para aplicar estilo : `<div>` e `<span>`
   - Criação de _hyperlinks_: `<a href="http://shayhowe.com">Shay</a>`
 
-# Aula prática
+- Implementação do módulo tasks-web-ui.js
 
-# Handlebars
+# Handlebars (12-11-2025)
 
 - npm install hbs
 - Handlebars templates
@@ -491,7 +487,10 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 [Handlebars](https://github.com/pillarjs/hbs)
 
-# Continuação da aula anterior
+<!---
+# Aula prática (17-11-2025)
+
+# HTML Forms (19-11-2025)
 
 - HTML Forms
  - Content-Type: application/x-www-form-urlencoded
@@ -502,7 +501,6 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
    - tasks-api.test.js
  - Aula Prática
 
-# Aula prática
 
 # Cascading Style Sheets
 
