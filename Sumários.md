@@ -487,7 +487,6 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 [Handlebars](https://github.com/pillarjs/hbs)
 
-<!---
 # Aula prática (17-11-2025)
 
 # HTML Forms (19-11-2025)
@@ -496,13 +495,15 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
  - Content-Type: application/x-www-form-urlencoded
  - `express.urlencoded` middleware 
  - Post/Redirect/Get - ver tasks-web-ui.js
- - Testes de integração
-   - supertest - npm install supertest --save-dev
-   - tasks-api.test.js
- - Aula Prática
+ 
+
+# Tasks - ElasticSearch (24-11-2025)
+
+- Revisão ElasticSearch
+- tasks-api.test.js
 
 
-# Cascading Style Sheets
+# Cascading Style Sheets (26-11-2025)
 
 - `express.static` - serve conteúdos estático
 - _Cascading Style Sheets (CSS)_
@@ -528,22 +529,15 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 ---
 
-# Express Middlewares
+<!---
 
-- _Middlewares_
-    - São funções que têm acesso ao objeto `Request` (`req`) e `Response` (`res`) e a função `next`, no cíclo de atendimento de um pedido HTTP.
-    - função com o descritor `(req, resp, next) => void`
-    - Podem realizar as seguintes tarefas:
-      - Executar código
-      - Alterar os objetos `Request` e `Response`
-      - Terminar o pedido (enviando a resposta)
-      - Invocar o _middleware_ seguinte
+- Testes de integração
+   - supertest - npm install supertest --save-dev
+   - tasks-api.test.js
 
-# Aula Prática
 
-# Aula Prática
 
-# Cookies e Estado de sessão
+# Cookies e Estado de sessão (3-12-2025)
 
 - _Cookies_
    - Request header `Cookie`
@@ -556,7 +550,7 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
    - Exemplo de utilização com o cesto de compras
 
 
-# Módulo Passport
+# Módulo Passport (8-12-2025)
 
 - Passport middlewares
    - `passport.initialize()`
@@ -568,9 +562,8 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 
 - Exemplo de uso do passport
 
-# Aula prática
 
-# JavaScript no browser. Document Object Model
+# JavaScript no browser. Document Object Model (15-12-2025)
 
 - Document Object Model (DOM)
   - Define a estrutura lógica, forma de acesso e manipulação de documentos.
@@ -613,7 +606,9 @@ Distinção entre modelo de chamada **síncrono** versus **assíncrono**.
 - [Introduction](https://devdocs.io/dom/document_object_model/introduction)
 - [DOM Events](https://devdocs.io/dom/document_object_model/events)
 
-# Aula prática
+
+
+# Aula prática (17-12-2025)
 
 --->
 
