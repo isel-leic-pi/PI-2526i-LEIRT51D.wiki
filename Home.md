@@ -2,6 +2,7 @@
 ### LEIRT51D - Inverno de 2025/2026
 Aulas de Programação na Internet turma LEIRT51D no inverno de 2025/2026
 
+* [Calendario de discussões](https://github.com/isel-leic-ipw/2526i-IPW-LEIC32D/wiki/Calendário--de-discussões-PI---IPW))
 * [Sumários](Sumários)
 * [Avaliação](https://github.com/isel-leic-ipw/2324i-IPW-LEIC31D/wiki/Evaluation)
 * [Bibliografia](https://github.com/isel-leic-ipw/2324i-IPW-LEIC31D/wiki/Bibliography)
